@@ -2,4 +2,4 @@
 
 A small project for Software Engineering HW4.
 
-The first revision adds a clearer project goal and running notes.
+The second revision documents the rollback demonstration.
